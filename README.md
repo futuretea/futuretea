@@ -1,33 +1,73 @@
-# Welcome to My GitHub! 👋
+# Hi, I'm Hang Yu 👋
 
-## About Me
+**futuretea** | Cloud-native builder | Go, Kubernetes, Harvester, Rancher, AIOps
 
-Hello! I'm futuretea, a developer passionate about Cloud-Native technologies, Golang, and AIOps. I enjoy solving real-world problems and building efficient, stable, and scalable software.
+Enrich & Enjoy. I build small, practical tools around infrastructure automation, Kubernetes operations, Harvester/Rancher workflows, and agent/MCP integrations.
 
-I’m currently learning AIOps.
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/-Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![Rancher](https://img.shields.io/badge/-Rancher-0075A8?style=flat-square&logo=rancher&logoColor=white)
 
-## Tech Stack
+## Start Here
 
-- 💻 Languages: Golang, Python, Shell
-- ☁️ Cloud-Native: Docker, Kubernetes, Istio
-- 🧰️ Frameworks: Go-zero, Gin, Kubebuilder
-- ⚙️ Middlewares: MySQL, Redis, Kafka
-- 🔧 DevOps：Terraform, Jenkins, Ansible
+- 🚀 **[harvester/harvester](https://github.com/harvester/harvester)** (5k+ stars) - open source hyperconverged infrastructure software.
+- 🧱 **[kubevirt/kubevirt](https://github.com/kubevirt/kubevirt)** (6.8k+ stars) - Kubernetes virtualization API and runtime.
+- 🧰 **[harvester/terraform-provider-harvester](https://github.com/harvester/terraform-provider-harvester)** (90+ stars) - Terraform provider for Harvester.
+- 🤖 **[rancher-mcp-server](https://github.com/futuretea/rancher-mcp-server)** - MCP server for Rancher.
+- 🧩 **[yunxiao-mcp-server](https://github.com/futuretea/yunxiao-mcp-server)** - MCP server for Alibaba Yunxiao.
+- ⚙️ **[harvester-auto](https://github.com/futuretea/harvester-auto)** - create a Harvester cluster with a single Slack command.
+- 🌐 **[harvester-netboot](https://github.com/futuretea/harvester-netboot)** - declarative multi-cluster Harvester network boot server.
 
-## Projects/Contributions
+## Recent Work
 
-- 🚀 [harvester/harvester](https://github.com/harvester/harvester) - Open source hyperconverged infrastructure (HCI) software
-- 🚀 [harvester/terraform-provider-harvester](https://github.com/harvester/terraform-provider-harvester) - Terraform Harvester provider
-- 🚀 [harvester/docker-machine-driver-harvester](https://github.com/harvester/docker-machine-driver-harvester) - Harvester Node driver
-- 🚀 [kubevirt/kubevirt](https://github.com/kubevirt/kubevirt) - Kubernetes Virtualization API and runtime in order to define and manage virtual machines.
-- 🚀 [futuretea/harvester-auto](https://github.com/futuretea/harvester-auto) - Create a Harvester Cluster with a single slack command.
-- 🚀 [futuretea/harvester-netboot](https://github.com/futuretea/harvester-netboot) - Declarative definition of multi-cluster Harvester network boot server.
-- 🚀 [futuretea/harvester-inventory](https://github.com/futuretea/harvester-inventory) - The ansible dynamic inventory to pull hosts from Harvester.
-- 🚀 [futuretea/homelab-webhook](https://github.com/futuretea/homelab-webhook) - apps -> homelab-webhook -> serverchan -> wechat
-- 🚀 [futuretea/ep](https://github.com/futuretea/ep) - A fast patterns expander
+### Harvester, Rancher & Kubernetes Ops
 
-## How to Reach Me
+- 🚀 **[harvester-auto](https://github.com/futuretea/harvester-auto)** - Slack-driven Harvester cluster creation.
+- 🌐 **[harvester-netboot](https://github.com/futuretea/harvester-netboot)** - declarative network boot for Harvester clusters.
+- 🧾 **[harvester-inventory](https://github.com/futuretea/harvester-inventory)** - Ansible dynamic inventory backed by Harvester.
+- 🛠️ **[kubectl-node-maintain](https://github.com/futuretea/kubectl-node-maintain)** - interactive TUI for Kubernetes node maintenance.
+- 📦 **[harbor-proxy](https://github.com/futuretea/harbor-proxy)** - stateless reverse proxy for Harbor registry repository prefixing.
 
-- 📧 Email: futuretea1024@gmail.com
+### Agent & MCP Tooling
 
-Feel free to explore my repositories and don't hesitate to reach out!
+- 🤖 **[rancher-mcp-server](https://github.com/futuretea/rancher-mcp-server)** - Model Context Protocol server for Rancher.
+- 🧩 **[yunxiao-mcp-server](https://github.com/futuretea/yunxiao-mcp-server)** - MCP server for Alibaba Yunxiao.
+- 🚨 **[flashduty-mcp-server](https://github.com/futuretea/flashduty-mcp-server)** - MCP server for FlashDuty incident management.
+- 🧠 **[localrecall-mcp-server](https://github.com/futuretea/localrecall-mcp-server)** - MCP server for LocalRecall.
+- 💬 **[wecom-bot-mcp-server](https://github.com/futuretea/wecom-bot-mcp-server)** - WeCom bot integration as an MCP server.
+- 🧑‍💻 **[rancher-assistant](https://github.com/futuretea/rancher-assistant)** - Claude Code plugin for Rancher workflows.
+- 🚦 **[flashduty-assistant](https://github.com/futuretea/flashduty-assistant)** - Claude Code plugin for FlashDuty workflows.
+
+### Go Utilities & Platform Building Blocks
+
+- 🔗 **[go-http-client](https://github.com/futuretea/go-http-client)** - lightweight Go HTTP client with a fluent chain API.
+- 💬 **[go-wecom-bot](https://github.com/futuretea/go-wecom-bot)** - Go SDK for WeCom group robot APIs.
+- 🌐 **[server](https://github.com/futuretea/server)** - simple HTTP server for logging GET and POST requests.
+- 🧱 **[bci](https://github.com/futuretea/bci)** - base images.
+- 🧰 **[se-skills](https://github.com/futuretea/se-skills)** - Solutions Engineer skills.
+
+## Archive
+
+Older repositories such as YApi helpers, Vagrant labs, Docker image experiments, and homelab scripts are kept public as history. I keep them out of the main project list so this profile reflects what I am actively building now.
+
+## What I'm Doing
+
+- Building MCP servers that connect AI agents to real operations systems.
+- Turning Harvester and Rancher workflows into repeatable CLI, GitOps, and chat-driven automation.
+- Maintaining a large set of forks for Kubernetes, cloud-native, observability, and AI-agent infrastructure research.
+- Learning and practicing AIOps with a bias toward tools that make operations more observable and repeatable.
+
+## GitHub Activity
+
+![GitHub Contribution Graph](https://ghchart.rshah.org/futuretea)
+
+## Connect
+
+[![GitHub](https://img.shields.io/badge/-futuretea-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/futuretea)
+[![Email](https://img.shields.io/badge/-futuretea1024%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:futuretea1024@gmail.com)
+
+> Keep the boring parts automated, keep the important parts understandable.
