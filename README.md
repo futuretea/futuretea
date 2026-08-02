@@ -16,9 +16,9 @@ Enrich & Enjoy. I build small, practical tools around infrastructure automation,
 
 - 🤖 **[rancher-mcp-server](https://github.com/futuretea/rancher-mcp-server)** - MCP server for Rancher.
 - 🧩 **[yunxiao-mcp-server](https://github.com/futuretea/yunxiao-mcp-server)** - MCP server for Alibaba Yunxiao.
-- 🚀 **[harvester/harvester](https://github.com/harvester/harvester)** (5k+ stars) - open source hyperconverged infrastructure software.
-- 🧱 **[kubevirt/kubevirt](https://github.com/kubevirt/kubevirt)** (6.8k+ stars) - Kubernetes virtualization API and runtime.
-- 🧰 **[harvester/terraform-provider-harvester](https://github.com/harvester/terraform-provider-harvester)** (90+ stars) - Terraform provider for Harvester.
+- 🚀 **[harvester/harvester](https://github.com/harvester/harvester)** (5k+ stars) - open source hyperconverged infrastructure software. Former maintainer, 150+ commits.
+- 🧱 **[kubevirt/kubevirt](https://github.com/kubevirt/kubevirt)** (6.8k+ stars) - Kubernetes virtualization API and runtime. Contributor.
+- 🧰 **[harvester/terraform-provider-harvester](https://github.com/harvester/terraform-provider-harvester)** (90+ stars) - Terraform provider for Harvester. Main author, 140+ commits.
 - ⚙️ **[harvester-auto](https://github.com/futuretea/harvester-auto)** - create a Harvester cluster with a single Slack command.
 - 🌐 **[harvester-netboot](https://github.com/futuretea/harvester-netboot)** - declarative multi-cluster Harvester network boot server.
 
