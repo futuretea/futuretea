@@ -12,6 +12,14 @@ Enrich & Enjoy. I build small, practical tools around infrastructure automation,
 ![Terraform](https://img.shields.io/badge/-Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 ![Rancher](https://img.shields.io/badge/-Rancher-0075A8?style=flat-square&logo=rancher&logoColor=white)
 
+## Featured: Tea Agent Engineering Suite
+
+| Stage | Project | What it does |
+| --- | --- | --- |
+| Guide | [tea-stack](https://github.com/futuretea/tea-stack) | Lightweight plugin that gives coding agents shared rules, reusable skills, and an independent code reviewer. |
+| Evaluate | [tea-eval](https://github.com/futuretea/tea-eval) | Blind evaluation harness with a leaderboard for comparing coding agents, rules, and skill sets. |
+| Ship | [tea-mate](https://github.com/futuretea/tea-mate) | Zero-dependency CLI for managing GitHub pull requests and GitLab merge requests across repositories. |
+
 ## Start Here
 
 - 🤖 **[rancher-mcp-server](https://github.com/futuretea/rancher-mcp-server)** - MCP server for Rancher.
@@ -76,6 +84,7 @@ Older repositories such as YApi helpers, Vagrant labs, Docker image experiments,
 
 ## What I'm Doing
 
+- Building the Tea Agent Engineering Suite to test agent workflows and ship changes across repositories.
 - Building MCP servers that connect AI agents to real infrastructure — databases, platforms, and incident management systems.
 - Turning Rancher workflows into repeatable CLI, GitOps, and chat-driven automation.
 - Maintaining a large set of forks for Kubernetes, cloud-native, observability, and AI-agent infrastructure research.
