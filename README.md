@@ -16,6 +16,7 @@ Enrich & Enjoy. I build small, practical tools around infrastructure automation,
 
 | Stage | Project | What it does |
 | --- | --- | --- |
+| Run | [tea](https://github.com/futuretea/tea) | Open-source Pi CLI launcher and extension kit with isolated profiles, decoupled rule/skill/agent mounts, runtime guardrails, external gates, and role-capable subagents. |
 | Guide | [tea-stack](https://github.com/futuretea/tea-stack) | Lightweight plugin that gives coding agents shared rules, reusable skills, and an independent code reviewer. |
 | Guard | [tea-guard](https://github.com/futuretea/tea-guard) | Cross-language, single-binary Rust CLI enforcing repository architecture boundaries, incremental size ratchets, and Git entropy radar with zero target-runtime dependencies. |
 | Evaluate | [tea-eval](https://github.com/futuretea/tea-eval) | Blind evaluation harness with a leaderboard for comparing coding agents, rules, and skill sets. |
